@@ -66,7 +66,7 @@ Este proyecto ha sido desarrollado como parte del proceso formativo en **Ingenie
 
 - **Ricardo Andrés Rojas Quintero**
 - **Emerson Díaz**
-- **Tuquerres**
+- **Daniel Tuquerres**
 
 ---
 
